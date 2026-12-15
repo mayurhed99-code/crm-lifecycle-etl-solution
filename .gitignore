@@ -1,0 +1,20 @@
+@"
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+output/
+logs/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath ".gitignore" -Encoding utf8
+.github/
